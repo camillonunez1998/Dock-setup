@@ -46,7 +46,7 @@ Uses the community project [displaylink-rpm](https://github.com/displaylink-rpm/
 - Version used: `displaylink-1.15.1-2.github_evdi` (EVDI 1.15.x, which fixes the build on EL 10.2).
 
 ```bash
-sudo dnf install ~/Downloads/displaylink-*.x86_64.rpm
+sudo dnf install ~/Downloads/centos*.x86_64.rpm
 ```
 
 Check that DKMS built EVDI for the running kernel:
@@ -66,7 +66,7 @@ sudo mokutil --import /var/lib/dkms/mok.pub
 
 1. Set a temporary password.
 2. Reboot (`systemctl reboot -i` if GNOME blocks the reboot).
-3. On the blue MOK screen: **Enroll MOK → Continue → Yes →** password **→ Reboot**.
+3. On the blue MOK screen: **Enroll MOK → Continue → Yes →** password **→ Reboot**. You may have to press multiple key during the boot to access the MOK screen.
 
 Check that the key was enrolled:
 
